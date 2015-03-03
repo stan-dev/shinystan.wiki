@@ -5,7 +5,7 @@
 
 If you don't have the `devtools` package install it by running 
 
-    `install.packages('devtools')`
+    install.packages('devtools')
 
 **Step 2.** Load the `devtools` package and install shinyStan by running 
 
