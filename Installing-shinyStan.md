@@ -14,10 +14,10 @@ If you don't have the `knitr` package, or if your `knitr` version is older than 
 **Step 2.** Load the `devtools` package and install shinyStan by running 
 
         library(devtools)
-        source_url("https://github.com/stan-dev/shinystan/raw/master/install_shinystan.R")
+        source_url("https://github.com/stan-dev/shinystan/raw/develop/install_shinystan.R")
         install_shinystan()
 
-If you prefer, you can download (or copy) the `install_shinystan` function [here](https://github.com/stan-dev/shinystan/blob/master/install_shinystan.R) and run `install_shinystan()`. 
+If you prefer, you can download (or copy) the `install_shinystan` function [here](https://github.com/stan-dev/shinystan/blob/develop/install_shinystan.R) and run `install_shinystan()`. 
 
 **Step 3.** After installation finishes restart R. 
 
