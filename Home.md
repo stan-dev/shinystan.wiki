@@ -7,6 +7,11 @@ If you don't have the `devtools` package install it by running
 
     install.packages('devtools')
 
+If you don't have the `knitr` package, or if your `knitr` version is older than v1.9 also install `knitr`
+
+    install.packages('knitr')
+
+
 **Step 2.** Load the `devtools` package and install shinyStan by running 
 
         library(devtools)
