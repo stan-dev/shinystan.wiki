@@ -17,4 +17,4 @@ If you prefer, you can download (or copy) the `install_shinystan` function [here
 
 **Step 3.** After installation finishes restart R. 
 
-You can then load the **shinyStan** package with `library(shinyStan)`.
+You can then load the shinyStan package with `library(shinyStan)`.
