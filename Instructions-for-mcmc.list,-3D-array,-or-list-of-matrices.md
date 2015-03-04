@@ -20,7 +20,7 @@ If you specify `model_name` then **shinyStan** will display the name of your mod
 
 ### 3-D array
 
-To convert a 3-D array to a `shinystan` object make sure that the 3 dimensions of the array correspond to the *number of iterations* **x** *number of chains*  **x** *number of parameters*. You can then `as.shinystan` exactly how it's used in the examples for `mcmc.list` objects above (but you don't need to convert your array to an `mcmc.list`).
+To convert a 3-D array to a `shinystan` object make sure that the 3 dimensions of the array correspond to the *number of iterations* **x** *number of chains*  **x** *number of parameters*. You can use then `as.shinystan` exactly how it's used in the examples for `mcmc.list` objects above (you do *not* need to first convert your array to an `mcmc.list`).
 
 ### List of matrices
 
