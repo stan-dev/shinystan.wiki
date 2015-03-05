@@ -1,9 +1,5 @@
 ### shinyStan video ###
-Thank you to Ehsan Karim for making the first shinyStan tutorial video:
-[![shinyStan tutorial video](http://img.youtube.com/vi/<X31xqNHcvQs>/hqdefault.jpg)](https://www.youtube.com/watch?v=X31xqNHcvQs)
-
-
-
+Thank you to Ehsan Karim for making the first [shinyStan tutorial video](https://www.youtube.com/watch?v=X31xqNHcvQs)
 
 ### Latest version: _1.0.0_ (25 Feb 2015)
 ### Installation instructions for the latest version of shinyStan
