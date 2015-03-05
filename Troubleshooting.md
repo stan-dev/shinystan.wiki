@@ -24,7 +24,7 @@ If you get an error message like the following during installation
     In addition: Warning message:
     package ‘htmlwidgets’ is not available (for R version 3.1.2) 
 
-then try running the command `chooseCRANmirror()` and select a different CRAN mirror for downloading packages. The `htmlwidgets` package is definitely available for R 3.1.2 but some CRAN mirrors seem to not have it available.  
+then try running the command `chooseCRANmirror()` and selecting a different CRAN mirror for downloading packages. The `htmlwidgets` package is definitely available for R 3.1.2 but a few mirrors apparently don't think so.   
 
 ### R_fromJSON error
 
