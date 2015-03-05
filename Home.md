@@ -1,9 +1,3 @@
-# shinyStan video 
-Thank you to Ehsan Karim for making the first [shinyStan tutorial video](https://www.youtube.com/watch?v=X31xqNHcvQs)
-
-[![shinyStan tutorial video](http://i61.tinypic.com/349f88m.png)](https://www.youtube.com/watch?v=X31xqNHcvQs)
-
-
 # Installation instructions for the latest version of shinyStan
 ### Latest version: _1.0.0_ (25 Feb 2015)
 
@@ -24,3 +18,11 @@ If you prefer, you can download (or copy) the `install_shinystan` function [here
 **Step 3.** After installation finishes restart R. 
 
 You can then load the shinyStan package with `library(shinyStan)`.
+
+***
+
+# shinyStan video 
+Thank you to Ehsan Karim for making the first [shinyStan tutorial video](https://www.youtube.com/watch?v=X31xqNHcvQs)
+
+[![shinyStan tutorial video](http://i61.tinypic.com/349f88m.png)](https://www.youtube.com/watch?v=X31xqNHcvQs)
+
