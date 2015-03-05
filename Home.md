@@ -4,7 +4,8 @@
 * [[Installing shinyStan|Installing shinyStan]]
 * [[Troubleshooting|Troubleshooting]]
 
-### Links
+### About shinyStan
+* [Blurb](https://github.com/stan-dev/shinystan/blob/develop/README.md)
 * [Online demo](https://jgabry.shinyapps.io/shinyStan_demo/)
 * [Videos](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-video)
 * [Blogs](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-blog-post)
