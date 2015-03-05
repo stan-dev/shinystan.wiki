@@ -1,1 +1,1 @@
-shinyStan is licensed under [GPLv3](http://www.gnu.org/copyleft/gpl.html).
+shinyStan is licensed under [GPLv3](https://github.com/stan-dev/shinystan/blob/develop/LICENSE).
