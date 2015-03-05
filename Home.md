@@ -12,5 +12,6 @@
 * [[Generating new quantities|Other functions: generating new quantities]] 
 
 ### More
-* [[Video|Links (videos, blog, ...)]]
-* [[Blog|Links (videos, blog, ...)]]
+* [Online demo](https://jgabry.shinyapps.io/shinyStan_demo/)
+* [Video](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-video)
+* [Blog](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-blog-post)
