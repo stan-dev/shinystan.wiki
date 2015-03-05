@@ -16,6 +16,16 @@ If you get an error message like the following during installation
 
 then it probably means that you have an old version of the `knitr` package installed. Try updating `knitr` to version >= 1.9 and reinstalling shinyStan.
 
+### Installation fails because htmltools not available 
+
+If you get an error message like the following during installation 
+
+    ERROR: dependency 'htmlwidgets' is not available for package 'threejs'
+    In addition: Warning message:
+    package ‘htmlwidgets’ is not available (for R version 3.1.2) 
+
+then try running the command `chooseCRANmirror()` and select a different CRAN mirror for downloading packages. The `htmlwidgets` package is definitely available for R 3.1.2 but some CRAN mirrors seem to not have it available.  
+
 ### R_fromJSON error
 
 While using shinyStan if you get an error message starting with `Error in .Call("R_fromJSON",` for example
