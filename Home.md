@@ -9,6 +9,7 @@
 * [Online demo](https://jgabry.shinyapps.io/shinyStan_demo/)
 * [Blog posts](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-blog-post)
 * [Videos](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-video)
+* [[License|License]]
 
 ### How-to
 * [[shinyStan with stanfit objects|Instructions for stanfit objects]]
