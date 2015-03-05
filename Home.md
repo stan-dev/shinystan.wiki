@@ -12,5 +12,5 @@
 * [[Generating new quantities|Other functions: generating new quantities]] 
 
 ### More
-* [[Video|Videos]]
-* [Blog](http://andrewgelman.com/2015/03/02/introducing-shinystan/)
+* [[Video|Links (videos, blog, ...)]]
+* [[Blog|Links (videos, blog, ...)]]
