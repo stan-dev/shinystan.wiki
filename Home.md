@@ -6,8 +6,8 @@
 
 ### Links
 * [Online demo](https://jgabry.shinyapps.io/shinyStan_demo/)
-* [Video](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-video)
-* [Blog](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-blog-post)
+* [Videos](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-video)
+* [Blogs](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-blog-post)
 
 ### How-to
 * [[shinyStan with stanfit objects|Instructions for stanfit objects]]
