@@ -14,7 +14,7 @@ If you get an error message like the following during installation
     Execution halted
     Error: Command failed (1)
 
-then it probably means that you have an old version of the `knitr` package installed. Try updating `knitr` to version >= 1.9 and reinstalling shinyStan.
+then it probably means that you have an old version of `knitr` or `rmarkdown` installed. Try updating `knitr` and `rmarkdown` and reinstalling shinyStan.
 
 ### Installation fails because htmltools not available 
 
