@@ -10,6 +10,6 @@
 
 * Dongying Song [ctb]
 
-***
 
-If you are interested in contributing to shinyStan (ideas, code, etc.) please contact [Jonah](mailto:jgabry@gmail.com).
+
+*If you are interested in contributing to shinyStan (ideas, code, etc.) please contact [Jonah](mailto:jgabry@gmail.com).*
