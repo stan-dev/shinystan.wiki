@@ -7,6 +7,7 @@
 ### About shinyStan
 * [[License|License]]
 * [Blurb](https://github.com/stan-dev/shinystan/blob/develop/README.md)
+* [[Contributors|Contributors]]
 * [Online demo](https://jgabry.shinyapps.io/shinyStan_demo/)
 * [Blog posts](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-blog-post)
 * [Videos](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-video)
