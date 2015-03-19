@@ -1,4 +1,4 @@
-***
+
 If you have trouble installing or using **shinyStan** we have a few tips on the [[Troubleshooting|Troubleshooting]] page. You can also contact us directly (see below). 
 
 We're very excited about **shinyStan**, but we're really just getting started on this project. Your feedback can help shape the future iterations of **shinyStan**, so we'd love to hear from you. For all **shinyStan** related topics (feature requests, bug reports, questions, comments, etc.) you can post to the [Stan Users Google Group](https://groups.google.com/forum/#!forum/stan-users) or to our GitHub issues page [here.](https://github.com/stan-dev/shinystan/issues) Thanks!
