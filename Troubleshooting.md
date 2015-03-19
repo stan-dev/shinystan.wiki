@@ -46,13 +46,13 @@ then try running the command `chooseCRANmirror()` and selecting a different CRAN
 
 Try running the following code to install an alternate version of the shinyBS package
 
-    devtools::install_github(jgabry/shinyBS, ref = "shinyBS_for_shinyStan")
+    devtools::install_github("jgabry/shinyBS", ref = "shinyBS_for_shinyStan")
 
 ### Text not visible (too dark) in options/customization panels
 
 Try running the following code to install an alternate version of the shinyBS package
 
-    devtools::install_github(jgabry/shinyBS, ref = "shinyBS_for_shinyStan")
+    devtools::install_github("jgabry/shinyBS", ref = "shinyBS_for_shinyStan")
 
 ### R_fromJSON error
 
