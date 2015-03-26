@@ -62,4 +62,4 @@ While using shinyStan if you get an error message starting with `Error in .Call(
     "R_fromJSON" not resolved from current namespace (RJSONIO)
     ERROR: [on_request_read] connection reset by peer
 
-you should restart your R session and relaunch shinyStan. (For example, if you're using RStudio you don't need to quit, just restart your session by clicking on the 'Session' menu and then 'Restart R'). 
+you should restart your R session and relaunch shinyStan. (For example, if you're using RStudio you don't need to quit, just restart your session by clicking on the 'Session' menu and then 'Restart R'.)
