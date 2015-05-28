@@ -13,9 +13,12 @@ If you don't have the `devtools` package install it by running
         source_url("https://github.com/stan-dev/shinystan/raw/develop/install_shinystan.R")
         install_shinystan()
 
+(By default the latest official release of shinyStan will be installed. To instead install the latest development version of shinyStan use `install_shinystan(branch = "develop")`.)
+
 If you prefer, you can download (or copy) the `install_shinystan` function [here](https://github.com/stan-dev/shinystan/blob/develop/install_shinystan.R) and run `install_shinystan()`. 
 
 **Step 3.** After installation finishes restart R. 
 
 You can then load the shinyStan package with `library(shinyStan)`.
+
 
