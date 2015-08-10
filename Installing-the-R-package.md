@@ -1,13 +1,16 @@
-### Update (10 Aug 2015)
+### Version 2.0.0 (10 Aug 2015)
 
-The **shinystan** R package v2.0.0 (a major update) will be available on CRAN shortly. In the meantime anyone wishing to install the development version of 2.0.0 can do so like this:
+[![Travis-CI Build Status](https://travis-ci.org/stan-dev/shinystan.svg?branch=develop)](https://travis-ci.org/stan-dev/shinystan)
+[![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/shinystan?color=blue)](http://cran.r-project.org/web/packages/shinystan)
 
-* `library(devtools)` # if you don't have devtools first run `install.packages("devtools")`
+* Install from CRAN:
 
-* `install_github("stan-dev/shinystan@shinystan2", dependencies = TRUE, build_vignettes = TRUE)`  
+    `install.packages("shinystan", type = "source", repos = "http://cran.rstudio.com")`
+    
+* Install from GitHub:
 
-* Restart R
+    `devtools::install_github("stan-dev/shinystan@develop", build_vignettes = TRUE)`
 
-* `library(shinystan)`
+Then restart R and load the package with `library("shinystan")`.
 
 
