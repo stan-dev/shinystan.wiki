@@ -1,5 +1,3 @@
-## Using ShinyStan with an mcmc.list, 3-D array, or list of matrices
-
 ### mcmc.list
 
 If you have an `mcmc.list` object called `my_mcmc` then you can use the `as.shinystan` function to convert `my_mcmc` into a shinystan object (sso) that can then be used with `launch_shinystan`: 
