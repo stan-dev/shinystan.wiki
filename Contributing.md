@@ -1,0 +1,1 @@
+Contributions are welcome! If you are interested in contributing (ideas, code, anything) please contact [Jonah](mailto:jgabry@gmail.com).
