@@ -1,1 +1,1 @@
-The **shinystan** package and ShinyStan interface are licensed under [GPLv3](http://www.gnu.org/licenses/gpl-3.0.en.html).
+The shinystan R package and ShinyStan interface are licensed under [GPLv3](http://www.gnu.org/licenses/gpl-3.0.en.html).
