@@ -16,3 +16,5 @@ recommended to install the [shinyapps](https://github.com/rstudio/shinyapps)
 package. You can do this by running
 
     devtools::install_github("rstudio/shinyapps")
+
+If installation fails please let us know and we'll help you get the package installed and running properly. See the links at the bottom of the page.
