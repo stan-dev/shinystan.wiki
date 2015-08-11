@@ -1,4 +1,4 @@
-###Deploying a ShinyStan app to [ShinyApps](http://www.shinyapps.io/)
+### Deploying a ShinyStan app to [ShinyApps](http://www.shinyapps.io/)
 
 Create a ShinyStan app unique to your model and host it online with RStudio's ShinyApps service (shinyapps.io). Each app you deploy will have a unique url. (Note: even if you don't use RStudio you can still use ShinyApps.) 
 
