@@ -1,4 +1,4 @@
-### Storing your model code in a `shinystan` object
+### Storing your model code in a shinystan object
 
 For Stan models (fit using [RStan](http://mc-stan.org)) the model code will automatically be stored in the `model_code` slot of your shinystan object. When the ShinyStan app is open you can view your model code on the Model Code page. 
 
