@@ -1,20 +1,20 @@
-### Deploying a ShinyStan app to [ShinyApps](http://www.shinyapps.io/)
+###Deploying a ShinyStan app to [ShinyApps](http://www.shinyapps.io/)
 
 Create a ShinyStan app unique to your model and host it online with RStudio's ShinyApps service (shinyapps.io). Each app you deploy will have a unique url. (Note: even if you don't use RStudio you can still use ShinyApps.) 
 
+<br>
 * **Step 1: Sign up for a (free or paid) ShinyApps account**
 
     To deploy your app to RStudio's shinyapps.io you will need a ShinyApps account. If you don't already have one you can sign up at [www.shinyapps.io](http://www.shinyapps.io/). The only limit to the number of different ShinyStan apps you can deploy is any limit set by RStudio for the [type of ShinyApps account](https://www.shinyapps.io/#pricing) you sign up for.
 
-
+<br>
 * **Step 2: Setup your account** 
 
     After signing up for a ShinyApps account, follow the [instructions](http://shiny.rstudio.com/articles/shinyapps.html) for setting up your account on your local system using the `shinyapps` package. If you don't have the `shinyapps` package installed you can install it by running 
 
     `devtools::install_github("rstudio/shinyapps")`
 
-
-
+<br>
 * **Step 3: Use `deploy_shinystan` to deploy your app**
 
     The `deploy_shinystan` function in the shinystan package will deploy a ShinyStan app unique to your model to RStudio's ShinyApps service. For example, the [ShinyStan online demo](https://jgabry.shinyapps.io/ShinyStan2Preview) was created this way. If `sso` is the shinystan object corresponding to the model you want to use for your app, then you can deploy the app to ShinyApps like this:
