@@ -7,12 +7,9 @@
 * [Website](http://mc-stan.org/interfaces/shinystan.html)
 * [Online demo](http://jgabry.shinyapps.io/ShinyStan2Preview)
 * [Blurb](https://github.com/stan-dev/shinystan/blob/shinystan2/README.md)
-* [Blog posts](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-blog-post)
-* [Videos](https://github.com/stan-dev/shinystan/wiki/Links-(videos,-blog,-...)#shinystan-video)
 * [[License|License]]
 
 ### Contributing
-
 * [[Contributing|Contributing]]
 
 ### How-to
