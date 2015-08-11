@@ -1,8 +1,7 @@
 # Contents 
 
-### Installing & troubleshooting
+### Installing
 * [[Installation|Installing the R package]]
-* [[Troubleshooting|Troubleshooting]]
 
 ### About
 * [Website](http://mc-stan.org/interfaces/shinystan.html)
