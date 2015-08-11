@@ -1,5 +1,3 @@
-[![shinystan](http://i59.tinypic.com/30ho2sn.jpg)](https://jgabry.shinyapps.io/ShinyStan2Preview)
+<a href="mc-stan.org"><img src="https://avatars0.githubusercontent.com/u/3374820?v=3&s=200" width=100 height=100></a>
 
-If you have trouble installing the R package or using the ShinyStan interface we have a few tips on the [[Troubleshooting|Troubleshooting]] page. You can also contact us directly (see below). 
-
-Your feedback can help shape the future iterations of ShinyStan, so we'd love to hear from you. For all ShinyStan related topics (feature requests, questions, comments, etc.) you can post to the [Stan Users Google Group](https://groups.google.com/forum/#!forum/stan-users). For bug reports please use the GitHub issue tracker [here.](https://github.com/stan-dev/shinystan/issues) Thanks!
+If you have trouble installing the R package or using the ShinyStan interface we have a few tips on the [[Troubleshooting|Troubleshooting]] page. You can also contact us directly. For all ShinyStan related topics (feature requests, questions, comments, etc.) you can post to the [Stan Users Google Group](https://groups.google.com/forum/#!forum/stan-users). For bug reports please use the [issue tracker.](https://github.com/stan-dev/shinystan/issues)
