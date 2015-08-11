@@ -1,6 +1,6 @@
 ### mcmc.list
 
-If you have an `mcmc.list` object called `my_mcmc` then you can use the `as.shinystan` function to convert `my_mcmc` into a shinystan object (sso) that can then be used with `launch_shinystan`: 
+If you have an mcmc.list object called `my_mcmc` then you can use the `as.shinystan` function to convert `my_mcmc` into a shinystan object (sso) that can then be used with `launch_shinystan`: 
 
     my_sso <- as.shinystan(my_mcmc)
     my_sso <- launch_shinystan(my_sso)
@@ -18,7 +18,7 @@ If you specify `model_name` then ShinyStan will display the name of your model o
 
 ### 3-D array
 
-To convert a 3-D array to a shinystan object make sure that the 3 dimensions of the array correspond to the *number of iterations* **x** *number of chains*  **x** *number of parameters*. You can then use `as.shinystan` exactly how it's used in the examples for `mcmc.list` objects above (you do *not* need to first convert your array to an `mcmc.list`).
+To convert a 3-D array to a shinystan object make sure that the 3 dimensions of the array correspond to the *number of iterations* **x** *number of chains*  **x** *number of parameters*. You can then use `as.shinystan` exactly how it's used in the examples for mcmc.list objects above (you do *not* need to first convert your array to an mcmc.list).
 
 ### List of matrices
 
