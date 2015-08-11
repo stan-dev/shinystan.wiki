@@ -13,8 +13,9 @@
 * [[Contributing|Contributing]]
 
 ### How-to
-* [[stanfit objects|Usage: stanfit objects (Stan models)]]
-* [[mcmc.list objects|Usage: mcmc.list, 3D array, or list of matrices]]
-* [[arrays, matrices, and lists|Usage: mcmc.list, 3D array, or list of matrices]]
-* [[Adding model code|Usage: storing model code]]
+* [[Use ShinyStan with stanfit objects|Usage: stanfit objects (Stan models)]]
+* [[Use ShinyStan with mcmc.list objects|Usage: mcmc.list, 3D array, or list of matrices]]
+* [[Use ShinyStan with arrays, matrices, and lists|Usage: mcmc.list, 3D array, or list of matrices]]
+* [[Store model code in a shinystan object|Usage: storing model code]]
 * [[Generating new quantities|Usage: generating new quantities]] 
+* [[Put your models online using ShinyStan|Usage: deploying to ShinyApps]] 
