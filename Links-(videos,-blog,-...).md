@@ -9,9 +9,3 @@
 [**shinyStan: a graphical user interface for exploring Bayesian models after MCMC**](http://www.meetup.com/nyhackr/events/220598094/) for *New York Open Statistical Programming* (nyhackR)
 
 [![nyhackr](http://i57.tinypic.com/wsaid.png)](http://www.meetup.com/nyhackr/events/220598094/)
-
-
-# Videos 
-Thank you to Ehsan Karim for making the first [shinyStan tutorial video](https://www.youtube.com/watch?v=X31xqNHcvQs)
-
-[![shinyStan tutorial video](http://i61.tinypic.com/349f88m.png)](https://www.youtube.com/watch?v=X31xqNHcvQs)
