@@ -1,3 +1,3 @@
 <a href="mc-stan.org"><img src="https://avatars0.githubusercontent.com/u/3374820?v=3&s=200" width=50 height=50></a>
 
-If you have trouble installing the R package or using the ShinyStan interface we have a few tips on the [[Troubleshooting|Troubleshooting]] page. You can also contact us directly. For all ShinyStan related topics (feature requests, questions, comments, etc.) you can post to the [Stan Users Google Group](https://groups.google.com/forum/#!forum/stan-users). For bug reports please use the [issue tracker.](https://github.com/stan-dev/shinystan/issues)
+For ShinyStan questions, feature requests, bug reports, etc., please visit the [Stan Users Google Group](https://groups.google.com/forum/#!forum/stan-users) and the ShinyStan [issue tracker.](https://github.com/stan-dev/shinystan/issues).
