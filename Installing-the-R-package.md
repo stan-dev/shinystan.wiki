@@ -1,16 +1,17 @@
 [![Travis-CI Build Status](https://travis-ci.org/stan-dev/shinystan.svg?branch=master)](https://travis-ci.org/stan-dev/shinystan)
 [![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/shinystan?color=blue)](http://cran.r-project.org/web/packages/shinystan)
 
-* Install from CRAN:
-
-    `install.packages("shinystan")` 
+### Install from CRAN
+`install.packages("shinystan")`
 
 If this fails, try adding the arguments `type='source'` and/or `repos='http://cran.rstudio.com'`.
     
-* Install from GitHub (requires [devtools](https://github.com/hadley/devtools) package):
+### Install from GitHub
+Requires devtools package (`install.packages("devtools")`)
 
-    `devtools::install_github("stan-dev/shinystan", build_vignettes = TRUE)`
-    
+`devtools::install_github("stan-dev/shinystan", build_vignettes = TRUE)`
+
+-------    
 To take advantage of all the features in the shinystan package, it is also 
 recommended to install the [shinyapps](https://github.com/rstudio/shinyapps) 
 package. You can do this by running
