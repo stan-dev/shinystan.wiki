@@ -10,9 +10,9 @@ To deploy your app to RStudio's shinyapps.io you will need a ShinyApps account. 
 
 **Step 2: Setup your account** 
 
-After signing up for a ShinyApps account, follow the [instructions](http://shiny.rstudio.com/articles/shinyapps.html) for setting up your account on your local system using the `shinyapps` package. If you don't have the `shinyapps` package installed you can install it by running 
+After signing up for a ShinyApps account, follow the [instructions](http://shiny.rstudio.com/articles/shinyapps.html) for setting up your account on your local system using the `rsconnect` package. If you don't have the `rsconnect` package installed you can install it by running 
 
-    devtools::install_github("rstudio/shinyapps")
+    devtools::install_github("rstudio/rsconnect")
 
 
 **Step 3: Use `deploy_shinystan` to deploy your app**
