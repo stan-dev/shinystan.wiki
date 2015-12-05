@@ -7,16 +7,21 @@
 If this fails, try adding the arguments `type='source'` and/or `repos='http://cran.rstudio.com'`.
     
 ### Install from GitHub
-Requires devtools package (`install.packages("devtools")`)
+
+First install the `devtools` package if not already installed:
+
+`install.packages("devtools")`
+
+Then the `shinystan` package can be installed using the following command:
 
 `devtools::install_github("stan-dev/shinystan", build_vignettes = TRUE)`
 
 -------    
 To take advantage of all the features in the shinystan package, it is also 
-recommended to install the [shinyapps](https://github.com/rstudio/shinyapps) 
+recommended to install the [rsconnect](https://github.com/rstudio/rsconnect) 
 package. You can do this by running
 
-    devtools::install_github("rstudio/shinyapps")
+    devtools::install_github("rstudio/rsconnect")
 
 
 ---------------
