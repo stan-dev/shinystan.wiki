@@ -8,11 +8,11 @@ If this fails, try adding the arguments `type='source'` and/or `repos='http://cr
     
 ### Install from GitHub
 
-First install the `devtools` package if not already installed:
+To install the `shinystan` package from GitHub, first install the `devtools` package if not already installed:
 
 `install.packages("devtools")`
 
-Then the `shinystan` package can be installed using the following command:
+Once `devtools` is installed you can then install the `shinystan` package using the following command:
 
 `devtools::install_github("stan-dev/shinystan", build_vignettes = TRUE)`
 
