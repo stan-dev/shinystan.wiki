@@ -12,14 +12,18 @@ To deploy your app to RStudio's shinyapps.io you will need a ShinyApps account. 
 
 After signing up for a ShinyApps account, follow the [instructions](http://shiny.rstudio.com/articles/shinyapps.html) for setting up your account on your local system using the `rsconnect` package. If you don't have the `rsconnect` package installed you can install it by running 
 
-    devtools::install_github("rstudio/rsconnect")
-
+```{r}
+if (!require("devtools")) install.packages("devtools")
+devtools::install_github("rstudio/rsconnect")
+```
 
 **Step 3: Use `deploy_shinystan` to deploy your app**
 
 The `deploy_shinystan` function in the shinystan package will deploy a ShinyStan app unique to your model to RStudio's ShinyApps service. For example, the [ShinyStan online demo](https://jgabry.shinyapps.io/ShinyStan2Preview) was created this way. If `sso` is the shinystan object corresponding to the model you want to use for your app, then you can deploy the app to ShinyApps like this:
 
-    deploy_shinystan(sso, appName = "appname", account = "username")
+```{r}
+deploy_shinystan(sso, appName = "appname", account = "username")
+```
 
 where the `appName` argument is the name you want to use for your app and `account` is your ShinyApps username (obtained in Step 1, above). If you only have one ShinyApps account configured then it should also work if you omit the `account` argument. 
 
