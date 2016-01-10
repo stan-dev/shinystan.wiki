@@ -1,8 +1,7 @@
 # Blog posts
-[**ShinyStan v2.0.0**](http://andrewgelman.com/2015/08/14/shinystan-v2-0-0/)  
-[**Introducing shinyStan**](http://andrewgelman.com/2015/03/02/introducing-shinystan/) on *Statistical Modeling, Causal Inference, and Social Science*. 
+[**ShinyStan v2.0.0**](http://andrewgelman.com/2015/08/14/shinystan-v2-0-0/) on *Statistical Modeling, Causal Inference, and Social Science*
 
-[![gelman blog](http://i59.tinypic.com/294ibk9.png)](http://andrewgelman.com/2015/03/02/introducing-shinystan/)
+[**Introducing shinyStan**](http://andrewgelman.com/2015/03/02/introducing-shinystan/) on *Statistical Modeling, Causal Inference, and Social Science*. 
 
 [**Killer app for (Bayesian) regression analysis**](http://makingsense.facilitatedsystems.com/2015/03/killer-app-for-bayesian-regression.html) on *Making Sense with Facilitated Systems*. 
 
