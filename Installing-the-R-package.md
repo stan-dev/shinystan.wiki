@@ -2,7 +2,10 @@
 [![CRAN_Status_Badge](http://www.r-pkg.org/badges/version/shinystan?color=blue)](http://cran.r-project.org/web/packages/shinystan)
 
 ### Install from CRAN
-`install.packages("shinystan")`
+
+```{r}
+install.packages("shinystan")
+```
 
 If this fails, try adding the arguments `type='source'` and/or `repos='http://cran.rstudio.com'`.
     
@@ -10,18 +13,24 @@ If this fails, try adding the arguments `type='source'` and/or `repos='http://cr
 
 To install the `shinystan` package from GitHub, first install the `devtools` package if not already installed:
 
-`install.packages("devtools")`
+```{r}
+install.packages("devtools")
+```
 
 Once `devtools` is installed you can then install the `shinystan` package using the following command:
 
-`devtools::install_github("stan-dev/shinystan", build_vignettes = TRUE)`
+```{r}
+devtools::install_github("stan-dev/shinystan", build_vignettes = TRUE)
+```
 
 -------    
 To take advantage of all the features in the shinystan package, it is also 
 recommended to install the [rsconnect](https://github.com/rstudio/rsconnect) 
 package. You can do this by running
 
-    devtools::install_github("rstudio/rsconnect")
+```{r}
+devtools::install_github("rstudio/rsconnect")
+```
 
 
 ---------------
