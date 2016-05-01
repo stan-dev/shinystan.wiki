@@ -23,16 +23,6 @@ Once `devtools` is installed you can then install the `shinystan` package using 
 devtools::install_github("stan-dev/shinystan", build_vignettes = TRUE)
 ```
 
--------    
-To take advantage of all the features in the shinystan package, it is also 
-recommended to install the [rsconnect](https://github.com/rstudio/rsconnect) 
-package. You can do this by running
-
-```{r}
-devtools::install_github("rstudio/rsconnect")
-```
-
-
 ---------------
 
 If installation fails please let us know and we'll help you get the package installed and running properly. See the links at the bottom of the page.
