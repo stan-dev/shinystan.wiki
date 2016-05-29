@@ -5,7 +5,7 @@
 
 ### About
 * [Website](http://mc-stan.org/interfaces/shinystan.html)
-* [Online demo](http://jgabry.shinyapps.io/ShinyStan2Preview)
+* [Online demo](http://jsg2201.shinyapps.io/ShinyStanDemo)
 * [Blurb](https://github.com/stan-dev/shinystan/blob/shinystan2/README.md)
 * [[License|License]]
 
